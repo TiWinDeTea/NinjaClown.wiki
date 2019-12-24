@@ -1,11 +1,13 @@
 ### Les actions
 
+* Rotater
+* Avancer, reculer
 * Attaque au cac
-* Shuriken (activation à distance de certains éléments interactifs)
+* Shuriken (attaque + activation à distance de certains éléments interactifs)
 * Bolas
 * Grappin façon zelda (choppe, déplacement rapide, déplacement au dessus de trous, récupération à distance avec des objets, …)
-* Niveau grappin avec un boss à esquiver
 * Fumigène // te cache seulement si t’es dedans ; ou alors : utiliser le quadtree ; ou alors : utiliser la carte statique
+* (bonus?) déplacement sur le côté
 
 
 ### Les adversaires
@@ -16,7 +18,6 @@
 * Ennemis invulnérable à des catégories d’attaques
 
 On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
-
 
 ### Les Élements interactifs
 
@@ -37,8 +38,8 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 
 
 ### Les autres idées (mécaniques, niveaux, …)
-* Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
 * Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’intéragir avec son bot
+* Niveau grappin avec un boss à esquiver
 
 Objectif de chaque niveau : réussissir à atteindre un point de passage
 * Lv 1. Tu peux aller à droite et à gauche, tu pop sur la bonne ligne
