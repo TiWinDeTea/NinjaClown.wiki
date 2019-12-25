@@ -67,3 +67,5 @@ Les « mobs passifs » du début pourraient être des innocents que l'organisa
 Lorsqu'il trahit l'organisation, on peut imaginer des niveaux où le ninja clown doit protéger les mêmes innocents qu'il devait éliminer auparavent.
 
 > En terme de « cohérence » (pour autant qu'on puisse en trouver une), ça impliquerait de rester sur de l'inspiration type « ninja, samurai, aire edo / sengoku » : on essayerait de dériver le style général et les ennemis de ça. Bien sûr, il n'est pas nécessaire d'être parfaitement fidèle à l'histoire (puisqu'on a un robot ninja, un laboratoire secret et un samurai d'acier pour commencer…).
+
+Remarque : dans la vidéo ninja clown JDG, le ninja, shinobi / espion / mercenaire japonais de l'aire Edo, semble assasinner un guerrier vêtu d'une tenue qui m'évoque plutôt la chine et qui semble pratiquer l'aïkido (合氣道), fondé par un japonais (Ueshiba) lors de la seconde guerre mondiale. De plus la musique derrière est également plutôt chinoise si je me trompe pas.
