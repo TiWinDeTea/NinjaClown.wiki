@@ -7,7 +7,7 @@
 * Bolas
 * Grappin façon zelda (choppe, déplacement rapide, déplacement au dessus de trous, récupération à distance avec des objets, …)
 * Fumigène // te cache seulement si t’es dedans ; ou alors : utiliser le quadtree ; ou alors : utiliser la carte statique
-* (bonus?) déplacement sur le côté
+* (facultatif?) déplacement sur le côté
 
 
 ### Les adversaires
@@ -38,10 +38,12 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 
 
 ### Les autres idées (mécaniques, niveaux, …)
+
 * Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’intéragir avec son bot
+* Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
 * Niveau grappin avec un boss à esquiver
 
-Objectif de chaque niveau : réussissir à atteindre un point de passage
+Objectif de chaque niveau : réussir à atteindre un point de passage
 * Lv 1. Tu peux aller à droite et à gauche, tu pop sur la bonne ligne
 * Lv 2. tu peux maintenant aller de haut en bas, le point de passage est dans un coin
 * Lv 3. Un mur te bloque le passage (il faut l’éviter)
@@ -56,4 +58,9 @@ Le robot s’échappe d’un labo où les gens rencontrés lui demandent de ne p
 > Récupérer des trucs chez eux qui débloquent de nouvelles fonctions
 > Bataille finale contre le "méchant" : tournois de morpion
 
+### Scénario, autre proposition
+
+Le robot, [ninja clown](https://www.youtube.com/watch?v=jgOu6QCF9ec), développé par le laboratoire secret de Néo-Edo doit accomplir les missions pour lesquelles il est programmé. Au début, c'est le personnel du laboratoire qui lui rajoute les premières fonctionnalitées de bases. Par la suite, il rencontre [le samurai d'acier](https://www.youtube.com/watch?v=WDZaa3nC3r8) et décide de trahir l'organisation qu'il servait jusque là. Le samurai d'acier lui permet de se libérer de leur contrôle et il devient alors le *ninja rōnin clown*. Par la suite, c'est le samurai d'acier qui lui permet d'obtenir de nouvelles fonctionnalitées.
+
+^ Il est possible de récupérer certains éléments proposés plus hauts : libération d'otages, bataille finale sous forme de tournois de morpion, etc.
 
