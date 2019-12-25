@@ -64,3 +64,4 @@ Le robot, [ninja clown](https://www.youtube.com/watch?v=jgOu6QCF9ec), développ�
 
 ^ Il est possible de récupérer certains éléments proposés plus hauts : libération d'otages, bataille finale sous forme de tournois de morpion, etc.
 
+Note : en terme de « cohérence » (pour autant qu'on puisse en trouver une), ça impliquerait de rester sur de l'inspiration type « ninja, samurai, aire edo / sengoku » : on essayerait de dériver le style général et les ennemis de ça.
