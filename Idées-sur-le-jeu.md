@@ -2,7 +2,7 @@
 
 * Rotater
 * Avancer, reculer
-* Attaque au cac
+* Attaque au càc
 * Shuriken (attaque + activation à distance de certains éléments interactifs)
 * Bolas
 * Grappin façon zelda (choppe, déplacement rapide, déplacement au dessus de trous, récupération à distance avec des objets, …)
