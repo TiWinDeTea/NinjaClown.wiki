@@ -63,7 +63,7 @@ Le robot s’échappe d’un labo où les gens rencontrés lui demandent de ne p
 Le robot, [ninja clown](https://www.youtube.com/watch?v=jgOu6QCF9ec), développé par le laboratoire secret de Néo-Edo doit accomplir les missions pour lesquelles il est programmé. Au début, c'est le personnel du laboratoire qui lui rajoute les premières fonctionnalitées de bases. Par la suite, il rencontre [le samurai d'acier](https://www.youtube.com/watch?v=WDZaa3nC3r8) et décide de trahir l'organisation qu'il servait jusque là. Le samurai d'acier lui permet de se libérer de leur contrôle et il devient alors le *ninja rōnin clown*. Par la suite, c'est le samurai d'acier qui lui permet d'obtenir de nouvelles fonctionnalitées.
 
 ^ Il est possible de récupérer certains éléments proposés plus hauts : libération d'otages, bataille finale sous forme de tournois de morpion, etc.
-Les « mobs passifs » di début pourraient être des innocents que l'organisation du ninja clown fait massacrer.
-Lorsqu'il trahit l'organisation, on peut imaginer des niveaux où il faut que le ninja clown protège ces mêmes innocents qu'il devait éliminer auparavent.
+Les « mobs passifs » du début pourraient être des innocents que l'organisation du ninja clown fait massacrer.
+Lorsqu'il trahit l'organisation, on peut imaginer des niveaux où le ninja clown doit protéger les mêmes innocents qu'il devait éliminer auparavent.
 
 Note : en terme de « cohérence » (pour autant qu'on puisse en trouver une), ça impliquerait de rester sur de l'inspiration type « ninja, samurai, aire edo / sengoku » : on essayerait de dériver le style général et les ennemis de ça.
