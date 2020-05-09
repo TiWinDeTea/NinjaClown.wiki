@@ -46,9 +46,9 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 Objectif de chaque niveau : réussir à atteindre un point de passage
 * Lv 1. Tu peux aller avancer et reculer, tu pop sur la bonne ligne, la sortie est devant
 * Lv 2. Cette fois il y a un bouton devant et la sortie est derrière
-* Lv 2. Tu peux maintenant tourner, le point de passage est dans un coin
-* Lv 3. Un mur te bloque le passage (il faut l’éviter)
-* Lv 4. Premier mob passif qui n'attaque pas mais te bloque le chemin
+* Lv 3. Tu peux maintenant tourner, le point de passage est dans un coin
+* Lv 4. Un mur te bloque le passage (il faut l’éviter)
+* Lv 5. Premier mob passif qui n'attaque pas mais te bloque le chemin
 > Emmener peu à peu le joueur vers un algo de path finding
 
 
