@@ -42,6 +42,7 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 * Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’intéragir avec son bot
 * Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
 * Niveau grappin avec un boss à esquiver
+* Projectiles qui s’annulent (ex de mécanique de niveau : un système qui lance des fèches toutes les 5 secondes, flèche qui active un faisceau laser qui en retour ferme une porte pour 5 secondes)
 
 
 * Après avoir fini le jeu en mode Ninjaclown, on peut jouer les scientifique et on doit arrêter le Ninjaclown
