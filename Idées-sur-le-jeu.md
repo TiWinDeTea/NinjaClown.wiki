@@ -22,8 +22,8 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 ### Les Élements interactifs
 
 * bouton (chronométré ou non)
-* porte (chronométré ou non)
-* plaque pression (chronométré ou non)
+* portail (chronométré ou non)
+* BIM (Boucle à induction magnétique) (chronométré ou non)
 * lampe qui révèle des mobs autrement invisible
 * caisses
 * coffres (pour débloquer des trucs)
@@ -42,6 +42,13 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 * Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’intéragir avec son bot
 * Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
 * Niveau grappin avec un boss à esquiver
+
+
+* Après avoir fini le jeu en mode Ninjaclown, on peut jouer les scientifique et on doit arrêter le Ninjaclown
+  * Limite de tics ?
+  * Anticamping ? (les scientifiques ne peuvent pas aller sur les cases ou ils étaient les X derniers tics)
+  * Ne pas oublier les shurikens
+
 
 Objectif de chaque niveau : réussir à atteindre un point de passage
 * Lv 1. Tu peux aller avancer et reculer, tu pop sur la bonne ligne, la sortie est devant
