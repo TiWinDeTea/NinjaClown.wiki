@@ -39,17 +39,28 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 
 ### Les autres idées (mécaniques, niveaux, …)
 
-* Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’intéragir avec son bot
+* Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’interagir avec son bot
 * Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
 * Niveau grappin avec un boss à esquiver
 * Projectiles qui s’annulent (ex de mécanique de niveau : un système qui lance des fèches toutes les 5 secondes, flèche qui active un faisceau laser qui en retour ferme une porte pour 5 secondes)
-
+* Niveau d'esquive où on doit alterner entre deux salles (sans murs) pendant qu'un ennemi tire sur le NinjaClown (à faire en déplaçant un bouton connecté à un shooter ; le shooter tire sur l'ennemi et il faut le battre de cette façon)
 
 * Après avoir fini le jeu en mode Ninjaclown, on peut jouer les scientifique et on doit arrêter le Ninjaclown
   * Limite de tics ?
   * Anticamping ? (les scientifiques ne peuvent pas aller sur les cases ou ils étaient les X derniers tics)
-  * Ne pas oublier les shurikens
+  * Ne pas oublier les shurikens que le NinjaClown peut envoyer comme frome d'"anticamping".
 
+* Niveau morpion
+  * On modélise les morpions comme des entités harmless emmurées (invisible + un booléen de camp)
+  * Le boss joue au morpion pareil en activant des interrupteurs
+  * En cas de défaite le NinjaClown se prend une salve de flèches
+  * En cas d'égalité on reset l'état du morpion
+  * Le bot joueur joue en premier
+  * Le boss joue aléatoirement sauf:
+    * Il ne joue pas son premier coup dans un coin
+    * S'il y a un moyen d'aligner trois pierres il va jouer de sorte à bloquer
+    * S'il a un moyen d'aligner trois pierres il va jouer de sorte à aligner
+    * (on peut simplifier les deux conditions plus haut en "il joue là où on peut aligner trois pierres de la même équipe)
 
 Objectif de chaque niveau : réussir à atteindre un point de passage
 * Lv 1. Tu peux aller avancer et reculer, tu pop sur la bonne ligne, la sortie est devant
@@ -57,7 +68,7 @@ Objectif de chaque niveau : réussir à atteindre un point de passage
 * Lv 3. Tu peux maintenant tourner, le point de passage est dans un coin
 * Lv 4. Un mur te bloque le passage (il faut l’éviter)
 * Lv 5. Premier mob passif qui n'attaque pas mais te bloque le chemin
-> Emmener peu à peu le joueur vers un algo de path finding
+> Emmener peu à peu le joueur vers un algo de pathfinding
 
 
 ### Le scénario
