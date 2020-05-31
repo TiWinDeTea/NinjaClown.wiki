@@ -39,6 +39,7 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 
 ### Les autres idées (mécaniques, niveaux, …)
 
+* Pack de cartes discrets (case par case) et pack de cartes continues
 * Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’interagir avec son bot
 * Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
 * Niveau grappin avec un boss à esquiver
