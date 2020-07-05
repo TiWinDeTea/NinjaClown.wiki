@@ -46,6 +46,7 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 * Projectiles qui s’annulent (ex de mécanique de niveau : un système qui lance des fèches toutes les 5 secondes, flèche qui active un faisceau laser qui en retour ferme une porte pour 5 secondes)
 * Niveau d'esquive où on doit alterner entre deux salles (sans murs) pendant qu'un ennemi tire sur le NinjaClown (à faire en déplaçant un bouton connecté à un shooter ; le shooter tire sur l'ennemi et il faut le battre de cette façon)
 * Niveau où il est nécessaire d'interpoler les mouvements d'ennemis invisible que le bot ne peut observer qu'un court instant à l'aide d'un bouton au début du niveau.
+* Niveau où il faut apprendre d'erreurs passées, et donc perdre un certain nombre de fois, pour atteindre l'objectif. Par exemple en interdisant à son bot d'aller dans certaines cellules qui mènent à des situations inextricables.
 
 * Après avoir fini le jeu en mode Ninjaclown, on peut jouer les scientifique et on doit arrêter le Ninjaclown
   * Limite de tics ?
