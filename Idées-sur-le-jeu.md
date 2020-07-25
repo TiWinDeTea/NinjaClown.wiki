@@ -1,8 +1,7 @@
 ### Les actions
 
 * Rotater
-* Avancer, reculer
-* Attaque au càc
+* Attaque au càc : frapper un ennemi pendant qu’il ne regarde pas (exemple d’utilisation : un type qui patrouille et qui met du temps à se retourner)
 * Shuriken (attaque + activation à distance de certains éléments interactifs)
 * Bolas
 * Grappin façon zelda (choppe, déplacement rapide, déplacement au dessus de trous, récupération à distance avec des objets, …)
@@ -39,6 +38,7 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 
 ### Les autres idées (mécaniques, niveaux, …)
 
+* Avancer c’est rapide, aller sur les côtés est plus lent, reculer est encore plus lent (se faire repérer devient plus punitif) > vitesse de déplacement limité en fonction de l’angle (coordonnées polaires) : la fonction donnant le maximum est soit quadratique soit sinusoïdale
 * Pack de cartes discrets (case par case) et pack de cartes continues
 * Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’interagir avec son bot
 * Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
