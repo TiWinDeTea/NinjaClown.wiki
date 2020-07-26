@@ -38,12 +38,15 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 
 ### Les autres idées (mécaniques, niveaux, …)
 
-* Avancer c’est rapide, aller sur les côtés est plus lent, reculer est encore plus lent (se faire repérer devient plus punitif) > vitesse de déplacement limité en fonction de l’angle (coordonnées polaires) : la fonction donnant le maximum est soit quadratique soit sinusoïdale
+* Avancer c’est rapide, aller sur les côtés est plus lent, reculer est encore plus lent (se faire repérer devient plus punitif) > vitesse de déplacement limité en fonction de l’angle (coordonnées polaires) : max(0, -0.3x²/2 - 0.1cos²(1.1x) + 1.1 - 0.03x²cos(x)) -- x entre -pi et pi
+
+* Se tourner diminue la vitesse linéaire maximum
+
 * Pack de cartes discrets (case par case) et pack de cartes continues
 * Boutons graphiques (au début 0, jusqu’à 2/4) permettant d’interagir avec son bot
 * Devoir attirer un mob sur une plaque pour qu’il nous ouvre la porte
 * Niveau grappin avec un boss à esquiver
-* Projectiles qui s’annulent (ex de mécanique de niveau : un système qui lance des fèches toutes les 5 secondes, flèche qui active un faisceau laser qui en retour ferme une porte pour 5 secondes)
+* Projectiles qui s’annulent (ex de mécanique de niveau : un système qui lance des flèches toutes les 5 secondes, flèche qui active un faisceau laser qui en retour ferme une porte pour 5 secondes)
 * Niveau d'esquive où on doit alterner entre deux salles (sans murs) pendant qu'un ennemi tire sur le NinjaClown (à faire en déplaçant un bouton connecté à un shooter ; le shooter tire sur l'ennemi et il faut le battre de cette façon)
 * Niveau où il est nécessaire d'interpoler les mouvements d'ennemis invisible que le bot ne peut observer qu'un court instant à l'aide d'un bouton au début du niveau.
 * Niveau où il faut apprendre d'erreurs passées, et donc perdre un certain nombre de fois, pour atteindre l'objectif. Par exemple en interdisant à son bot d'aller dans certaines cellules qui mènent à des situations inextricables.
