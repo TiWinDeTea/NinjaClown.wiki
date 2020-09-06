@@ -50,6 +50,7 @@ On doit pouvoir reconnaître facilement quel type d’ennemi fait quoi
 * Niveau d'esquive où on doit alterner entre deux salles (sans murs) pendant qu'un ennemi tire sur le NinjaClown (à faire en déplaçant un bouton connecté à un shooter ; le shooter tire sur l'ennemi et il faut le battre de cette façon)
 * Niveau où il est nécessaire d'interpoler les mouvements d'ennemis invisible que le bot ne peut observer qu'un court instant à l'aide d'un bouton au début du niveau.
 * Niveau où il faut apprendre d'erreurs passées, et donc perdre un certain nombre de fois, pour atteindre l'objectif. Par exemple en interdisant à son bot d'aller dans certaines cellules qui mènent à des situations inextricables.
+* Des activables qui font apparaître des mobs (spawners) ; soit des mobs aggressifs (ie : des scientifiques), soit gérés en plus par le bot du joueur, soit allié au joueur mais auto contrôlé
 
 * Après avoir fini le jeu en mode Ninjaclown, on peut jouer les scientifique et on doit arrêter le Ninjaclown
   * Limite de tics ?
